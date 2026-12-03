@@ -67,8 +67,8 @@ Aplicativo mobile que apresenta uma Pokédex consumindo dados da [PokeAPI](https
 ### Instalação
 
 ```bash
-git clone https://github.com/JGOliveiraQ/atividadecoding.git
-cd atividadecoding
+git clone https://github.com/JGOliveiraQ/pokedex-explorer.git
+cd pokedex-explorer
 npm install
 ```
 
